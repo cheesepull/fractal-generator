@@ -11,7 +11,7 @@ RES_X = 1200
 RES_Y = 900
 MAX_ITER = 256
 
-DEBOUNCE_MS = 10    # не рекомендуется трогать
+DEBOUNCE_MS = 20    # not recommended to touch unless you know what you are doing
 
 class FractalViewBox(pg.ViewBox):
     def __init__(self, viewer):
