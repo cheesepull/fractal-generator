@@ -9,10 +9,9 @@ import fkernel
 
 RES_X = 1200
 RES_Y = 900
-MAX_ITER = 1024
-DEBOUNCE_MS = 10
+MAX_ITER = 256
 
-
+DEBOUNCE_MS = 10    # не рекомендуется трогать
 
 class FractalViewBox(pg.ViewBox):
     def __init__(self, viewer):
